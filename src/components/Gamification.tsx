@@ -1,7 +1,7 @@
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 import AchievementsCard from "./AchievementsCard";
-import { MedalIcon, QrIcon, CheckIcon } from "./Icons";
+import { MedalIcon, CaptureIcon, CheckIcon } from "./Icons";
 
 export default function Gamification() {
   return (
@@ -19,23 +19,23 @@ export default function Gamification() {
             align="left"
             invert
             eyebrow="Gamificação"
-            title="Cada marco descoberto vira conquista"
-            description="Transforme o passeio num jogo: escaneie QR Codes nos locais, valide sua presença e colecione medalhas que contam a sua jornada pela região."
+            title="Cada atrativo descoberto vira medalha"
+            description="Transforme o passeio num jogo: chegue ao atrativo, capture a medalha daquele lugar e acumule pontos. São 52 atrativos, cada um com arte própria, esperando por você na região."
           />
 
           <ul className="mt-8 space-y-4">
             {[
               {
-                icon: QrIcon,
-                text: "Coleta por QR Code com validação de presença no local.",
+                icon: CaptureIcon,
+                text: "Captura liberada a até 70 m do atrativo, com a visita validada nos nossos servidores.",
               },
               {
                 icon: MedalIcon,
-                text: "Medalhas e badges desbloqueáveis ao completar rotas.",
+                text: "Medalhas de bronze, prata, ouro e diamante — até a Caçador de Cachoeiras.",
               },
               {
                 icon: CheckIcon,
-                text: "Progresso salvo: acompanhe quantos marcos faltam.",
+                text: "Progresso salvo no seu perfil: acompanhe quantos atrativos faltam.",
               },
             ].map((item) => {
               const Icon = item.icon;

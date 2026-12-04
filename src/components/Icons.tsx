@@ -35,12 +35,43 @@ export const AudioIcon = (p: IconProps) => (
   </svg>
 );
 
-export const QrIcon = (p: IconProps) => (
+/** Mira de captura: o atrativo entra no alvo quando você chega perto. */
+export const CaptureIcon = (p: IconProps) => (
   <svg {...base(p)}>
-    <rect x="3" y="3" width="7" height="7" rx="1" />
-    <rect x="14" y="3" width="7" height="7" rx="1" />
-    <rect x="3" y="14" width="7" height="7" rx="1" />
-    <path d="M14 14h3v3M21 14v.01M14 21h3M21 17v4M17 21h.01" />
+    <circle cx="12" cy="12" r="7" />
+    <circle cx="12" cy="12" r="2.5" />
+    <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
+  </svg>
+);
+
+export const DownloadIcon = (p: IconProps) => (
+  <svg {...base(p)}>
+    <path d="M12 4v11M7.5 10.5 12 15l4.5-4.5" />
+    <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" />
+  </svg>
+);
+
+/** Bandeirinhas de festa: manifestações culturais. */
+export const CultureIcon = (p: IconProps) => (
+  <svg {...base(p)}>
+    <path d="M3 5c6 2.5 12 2.5 18 0" />
+    <path d="M5.5 6.2 7 11l2-4.1M11 6.9 12.5 11.6 14 6.9M15 6.9l2 4.1 1.5-4.8" />
+    <path d="M6 15c2 0 2 1.5 4 1.5s2-1.5 4-1.5 2 1.5 4 1.5" />
+  </svg>
+);
+
+export const WaterfallIcon = (p: IconProps) => (
+  <svg {...base(p)}>
+    <path d="M3 4h11a3 3 0 0 1 3 3" />
+    <path d="M8 7v9M11.5 7v11M15 9v6" />
+    <path d="M3 20c1.5-1 3-1 4.5 0s3 1 4.5 0 3-1 4.5 0 3 1 4.5 0" />
+  </svg>
+);
+
+export const BellIcon = (p: IconProps) => (
+  <svg {...base(p)}>
+    <path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15L6 16Z" />
+    <path d="M10 20.5a2 2 0 0 0 4 0" />
   </svg>
 );
 

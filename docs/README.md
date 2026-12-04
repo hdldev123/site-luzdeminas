@@ -2,7 +2,7 @@
 
 Documentação técnica e funcional da landing page de divulgação do app **Luz de
 Minas** — turismo histórico e cultural da Zona da Mata mineira (Circuito Luz de
-Minas: Cataguases, Leopoldina e Piacatuba/Itamarati).
+Minas: Cataguases, Itamarati de Minas e Leopoldina/Piacatuba).
 
 > Esta documentação é **atualizada a cada commit**. Veja o histórico em
 > [CHANGELOG.md](./CHANGELOG.md).

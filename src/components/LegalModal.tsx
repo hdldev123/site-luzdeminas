@@ -2,6 +2,7 @@
 
 import { useState, type ReactNode } from "react";
 import Modal from "./Modal";
+import { siteConfig } from "@/lib/config";
 
 type LegalTab = "terms" | "privacy";
 
@@ -109,8 +110,21 @@ const prose =
 function Atualizado() {
   return (
     <span className="inline-block rounded-full bg-brand-green/10 px-3 py-1 text-xs font-semibold text-brand-green dark:bg-brand-leaf/10 dark:text-brand-leaf">
-      Última atualização: julho de 2026
+      Última atualização: dezembro de 2026
     </span>
+  );
+}
+
+/** E-mail de suporte/DPO — o mesmo do rodapé (`siteConfig.contact.email`). */
+function EmailSuporte() {
+  const email = siteConfig.contact.email;
+  return (
+    <a
+      href={`mailto:${email}`}
+      className="break-all font-semibold text-brand-green underline dark:text-brand-leaf"
+    >
+      {email}
+    </a>
   );
 }
 
@@ -141,11 +155,13 @@ function LegalTerms() {
 
       <Section title="1. O serviço">
         <p>
-          O Luz de Minas oferece rotas turísticas guiadas, áudio-guias, coleta de
-          marcos por QR Code, conquistas e medalhas, percursos de caminhada e um
-          Guia Local com serviços e parceiros das cidades do circuito. Alguns
-          recursos dependem de permissões do dispositivo (localização, câmera e,
-          se você autorizar, dados de atividade física).
+          O Luz de Minas oferece rotas turísticas guiadas com download offline,
+          áudio-guias, captura de atrativos turísticos por geolocalização,
+          conquistas e medalhas, manifestações culturais, cachoeiras regionais,
+          percursos de caminhada e um Guia Local com serviços e parceiros das
+          cidades do circuito. Alguns recursos dependem de permissões do
+          dispositivo (localização, câmera, bússola e giroscópio, notificações
+          e, se você autorizar, dados de atividade física).
         </p>
       </Section>
 
@@ -163,7 +179,10 @@ function LegalTerms() {
         <p>Ao utilizar o Luz de Minas, você concorda em não:</p>
         <ul>
           <li>publicar conteúdo ilícito, ofensivo, falso ou que viole direitos de terceiros;</li>
-          <li>burlar a validação de visitas, conquistas ou qualquer mecânica do aplicativo;</li>
+          <li>
+            burlar a captura de atrativos — por exemplo, com localização falsa
+            (Fake GPS) —, as conquistas ou qualquer mecânica do aplicativo;
+          </li>
           <li>tentar acessar sistemas, dados ou contas de terceiros sem autorização;</li>
           <li>utilizar o serviço para fins comerciais não autorizados ou envio de spam.</li>
         </ul>
@@ -176,6 +195,14 @@ function LegalTerms() {
           gratuita para exibi-los dentro da plataforma e na divulgação do
           circuito. Você é o único responsável pelo conteúdo que compartilha e
           garante ter os direitos necessários para tanto.
+        </p>
+        <p>
+          Não há tolerância para conteúdo ofensivo, discriminatório, sexual,
+          violento ou de assédio, nem para usuários abusivos. No app, você pode
+          denunciar qualquer avaliação e bloquear o autor tocando em “⋯” ao lado
+          dela. Analisamos as denúncias em até 24 horas, removemos o conteúdo
+          que viole estes Termos e podemos suspender ou excluir a conta de quem o
+          publicou.
         </p>
       </Section>
 
@@ -225,13 +252,7 @@ function LegalTerms() {
         <p>
           Estes Termos podem ser atualizados a qualquer momento; a versão vigente
           estará sempre disponível nesta página. Dúvidas podem ser enviadas para{" "}
-          <a
-            href="mailto:hdlgithub@gmail.com"
-            className="font-semibold text-brand-green underline dark:text-brand-leaf"
-          >
-            hdlgithub@gmail.com
-          </a>
-          . Aplica-se a legislação brasileira, elegendo-se o foro da comarca de
+          <EmailSuporte />. Aplica-se a legislação brasileira, elegendo-se o foro da comarca de
           Cataguases/MG para dirimir eventuais controvérsias.
         </p>
       </Section>
@@ -241,7 +262,9 @@ function LegalTerms() {
 
 /* ------------------------------------------------------------------ */
 /* Política de Privacidade                                             */
-/* (reproduz o conteúdo publicado em hdldev123.github.io)              */
+/* Espelha a política exibida no app (components/ConteudoLegal.tsx do  */
+/* app-luz-de-minas) e a página hdlsolucoes.dev.br/rotaluzdeminas/      */
+/* politica-privacidade/. Ao mudar uma, sincronize as outras.           */
 /* ------------------------------------------------------------------ */
 
 function LegalPrivacy() {
@@ -267,8 +290,10 @@ function LegalPrivacy() {
             correspondente.
           </li>
           <li>
-            <strong>Localização (GPS):</strong> usada para validar a leitura de QR
-            Codes nos atrativos turísticos e centralizar o mapa.
+            <strong>Localização (GPS) e sensores de movimento (bússola e
+            giroscópio):</strong> usados para validar que você está no atrativo
+            turístico no momento da captura, posicionar o mascote no modo câmera
+            e centralizar o mapa.
           </li>
           <li>
             <strong>Dados de saúde (passos e calorias):</strong> coletados apenas
@@ -277,6 +302,12 @@ function LegalPrivacy() {
           <li>
             <strong>Conteúdo que você publica:</strong> avaliações e fotos da
             comunidade.
+          </li>
+          <li>
+            <strong>Notificações:</strong> se você permitir, guardamos um
+            identificador do aparelho (token de notificação), as categorias que
+            você escolheu receber e, se houver conta, o vínculo com ela. Você
+            pode desligar a qualquer momento em Configurações.
           </li>
         </ul>
       </Section>
@@ -296,8 +327,10 @@ function LegalPrivacy() {
 
       <Section title="3. Compartilhamento e transferência internacional">
         <p>
-          Utilizamos o Supabase (banco de dados e autenticação) e o Google Maps,
-          cujos servidores podem estar fora do Brasil — havendo, portanto,
+          Utilizamos o Supabase (banco de dados e autenticação), o Google Maps
+          e, para entregar notificações, o serviço de push da Expo junto ao
+          Firebase Cloud Messaging (Google) e ao Apple Push Notification
+          service, cujos servidores podem estar fora do Brasil — havendo, portanto,
           transferência internacional de dados. Para identificar o município a
           partir do CEP, consultamos o serviço ViaCEP. Não vendemos os seus dados.
           O WhatsApp e os aplicativos de mapa são abertos por você, sob a sua
@@ -324,14 +357,7 @@ function LegalPrivacy() {
       <Section title="6. Contato do Encarregado (DPO)">
         <p>
           Dúvidas sobre privacidade ou solicitações relativas aos seus dados podem
-          ser enviadas para:{" "}
-          <a
-            href="mailto:hdlgithub@gmail.com"
-            className="font-semibold text-brand-green underline dark:text-brand-leaf"
-          >
-            hdlgithub@gmail.com
-          </a>
-          .
+          ser enviadas para: <EmailSuporte />.
         </p>
       </Section>
 

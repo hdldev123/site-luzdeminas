@@ -3,9 +3,9 @@ import ModalTrigger from "./ModalTrigger";
 import { TagIcon, MapPinIcon, WhatsAppIcon, ArrowRightIcon } from "./Icons";
 
 const FOR_TOURISTS = [
-  { icon: MapPinIcon, text: "Restaurantes, hotéis, farmácias e lojas com “Como Chegar”." },
+  { icon: MapPinIcon, text: "Serviços locais, restaurantes, hotéis, lojas, postos e farmácias com “Como Chegar”." },
   { icon: WhatsAppIcon, text: "Contato direto via WhatsApp com cada parceiro." },
-  { icon: TagIcon, text: "Cupons de desconto exclusivos para quem explora o circuito." },
+  { icon: TagIcon, text: "Cupons de desconto nos parceiros em destaque, para quem explora o circuito." },
 ];
 
 /** Kicker editorial: filete + label espaçado (consistente com o resto do site). */
