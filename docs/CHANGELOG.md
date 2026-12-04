@@ -2,6 +2,35 @@
 
 Registro de mudanças por commit. As mais recentes no topo.
 
+## Captura de atrativos no lugar do QR Code (app 1.2.0)
+
+O app não usa mais QR Code: a coleta virou **Captura de Atrativos**, liberada a
+até 70 m do local e validada no servidor por GPS. O site foi revisado inteiro
+contra o `app-luz-de-minas` 1.2.0 (README, telas Como usar/Ajuda/Sobre e
+`ConteudoLegal.tsx`).
+
+- **Como funciona**: o passo 3 passa a ser "Capture e ganhe medalhas" (coruja no
+  cenário ilustrado ou pela câmera); novo `CaptureIcon` no lugar do `QrIcon`,
+  que saiu de `Icons.tsx`.
+- **Funcionalidades**: 52 atrativos, captura, quadro de medalhas (bronze a
+  diamante, compartilhamento), download offline, Manifestações Culturais,
+  Cachoeiras Regionais, Saúde e Bem-Estar com Health Connect e notificações.
+  Card-líder + 10 itens fecham as linhas nos grids de 2 e 3 colunas. Novos
+  ícones: `DownloadIcon`, `CultureIcon`, `WaterfallIcon`, `BellIcon`.
+- **Gamificação**: medalhas reais do app (Primeiros Olhares, Pé na Estrada,
+  Caminhos da Mata, Caçador de Cachoeiras) e contador sobre 52 atrativos.
+- **Terminologia**: "marco" vira "atrativo", como na interface do app.
+- **Cidades**: ordem e nomes como no app (Cataguases, Itamarati de Minas,
+  Leopoldina/Piacatuba); texto de Itamarati corrigido (Usina Maurício, represa,
+  cachoeiras), no lugar de "memória ferroviária".
+- **Termos e Política**: espelham o texto legal do app (captura por
+  geolocalização, sensores, notificações push, moderação com denúncia e
+  bloqueio). E-mail de contato e de DPO passa a ser
+  `suportehdlsolucoes@hdlsolucoes.dev.br`, o mesmo das páginas públicas do app.
+- **SEO**: descrição, Open Graph e JSON-LD sem QR Code; palavras-chave com
+  Itamarati de Minas e cachoeiras.
+- Removido `public/qr.jpeg` (captura do antigo leitor, já fora do carrossel).
+
 ## App nas lojas: links da App Store e do Google Play
 
 - O app **Rotas Luz de Minas** saiu nas duas lojas, então o site deixou o modo

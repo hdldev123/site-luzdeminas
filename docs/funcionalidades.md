@@ -41,11 +41,13 @@ No footer, **Termos de Uso** e **Política de Privacidade** abrem o mesmo modal
 com **duas abas** (`LegalModal.tsx`). O link clicado define a aba inicial:
 `kind="terms"` abre em Termos, `kind="privacy"` em Política.
 
-- **Política de Privacidade**: reproduz o texto oficial publicado em
-  `hdldev123.github.io/politica-privacidade` (LGPD, DPO, direitos do titular).
-  Ao atualizar a política, sincronize os dois lugares.
-- **Termos de Uso**: redigidos para os recursos reais do app (rotas, QR Code,
-  conquistas, Guia Local, conteúdo do usuário). **Não substituem revisão
+- **Política de Privacidade**: espelha a política exibida no próprio app
+  (`components/ConteudoLegal.tsx` do `app-luz-de-minas`) e a página
+  `hdlsolucoes.dev.br/rotaluzdeminas/politica-privacidade/` (LGPD, DPO,
+  direitos do titular). Ao atualizar a política, sincronize os três lugares.
+- **Termos de Uso**: redigidos para os recursos reais do app (rotas, captura de
+  atrativos por geolocalização, conquistas, Guia Local, conteúdo do usuário e
+  moderação). **Não substituem revisão
   jurídica** antes de um uso contratual estrito.
 
 ### Download nas lojas (`StoreButtons`)

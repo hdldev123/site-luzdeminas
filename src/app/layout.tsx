@@ -28,15 +28,17 @@ export const metadata: Metadata = {
     template: "%s · Luz de Minas",
   },
   description:
-    "Explore a história, a arquitetura e o modernismo da Zona da Mata mineira com rotas guiadas, áudio-guia e recompensas a cada marco que você descobre. Conheça o Circuito Luz de Minas: Cataguases, Leopoldina e Piacatuba/Itamarati.",
+    "Explore a história, a arquitetura e o modernismo da Zona da Mata mineira com rotas guiadas, áudio-guia e uma medalha a cada atrativo que você captura. Conheça o Circuito Luz de Minas: Cataguases, Itamarati de Minas e Leopoldina/Piacatuba.",
   keywords: [
     "Luz de Minas",
+    "Rota Luz de Minas",
     "Circuito Luz de Minas",
     "turismo Zona da Mata",
     "Cataguases modernismo",
     "Leopoldina",
     "Piacatuba",
-    "Itamarati",
+    "Itamarati de Minas",
+    "cachoeiras Zona da Mata",
     "áudio-guia",
     "rotas turísticas",
     "Oscar Niemeyer",
@@ -53,7 +55,7 @@ export const metadata: Metadata = {
     siteName: "Luz de Minas",
     title: "Luz de Minas — Turismo histórico e cultural da Zona da Mata",
     description:
-      "Rotas guiadas, áudio-guia e recompensas a cada marco do Circuito Luz de Minas. Descubra o modernismo de Cataguases e a história da Zona da Mata mineira.",
+      "Rotas guiadas, áudio-guia e uma medalha a cada atrativo do Circuito Luz de Minas. Descubra o modernismo de Cataguases e a história da Zona da Mata mineira.",
     images: [
       {
         // <<og-image>> — substitua por uma imagem 1200x630 em /public/og-image.jpg
@@ -68,7 +70,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Luz de Minas — Turismo histórico e cultural da Zona da Mata",
     description:
-      "Rotas guiadas, áudio-guia e recompensas a cada marco do Circuito Luz de Minas.",
+      "Rotas guiadas, áudio-guia e uma medalha a cada atrativo do Circuito Luz de Minas.",
     images: ["/og-image.jpg"],
   },
   icons: {
@@ -93,12 +95,12 @@ const jsonLd = {
   applicationCategory: "TravelApplication",
   inLanguage: "pt-BR",
   description:
-    "App de turismo histórico e cultural da Zona da Mata mineira. Rotas guiadas, áudio-guia, coleta de marcos por QR Code, conquistas e guia local com cupons.",
+    "App de turismo histórico e cultural da Zona da Mata mineira. Rotas guiadas com download offline, áudio-guia, captura de atrativos por geolocalização, quadro de medalhas, guia local com cupons, manifestações culturais e cachoeiras regionais.",
   offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" },
   url: SITE_URL,
   installUrl: [siteConfig.links.appStore, siteConfig.links.googlePlay],
   about:
-    "Circuito Luz de Minas — Cataguases, Leopoldina e Piacatuba/Itamarati, berço do modernismo brasileiro.",
+    "Circuito Luz de Minas — Cataguases, Itamarati de Minas e Leopoldina/Piacatuba, na Zona da Mata mineira, berço do modernismo brasileiro.",
 };
 
 export default function RootLayout({

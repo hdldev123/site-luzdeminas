@@ -19,14 +19,14 @@ const CITIES = [
     name: "Leopoldina / Piacatuba",
     src: "/leopoldina.jpg",
     alt: "Centro histórico de Leopoldina",
-    text: "Tradição cafeeira, casario histórico e a hospitalidade que define a Zona da Mata.",
+    text: "Tradição cafeeira, o casarão e a Rua das Pedras de Piacatuba, igrejas, museus e cachoeiras para fechar o dia.",
   },
   {
     stop: "03",
     name: "Itamarati de Minas",
     src: "/itamarati.png",
-    alt: "Distrito de Itamarati de Minas",
-    text: "Distritos de charme interiorano, memória ferroviária e paisagens que pedem uma boa caminhada.",
+    alt: "Paisagem de Itamarati de Minas",
+    text: "O Museu-Parque Usina Maurício, a represa e as cachoeiras Poeira D'Água e Véu de Noiva: natureza e a memória da energia que moveu Minas.",
   },
 ];
 

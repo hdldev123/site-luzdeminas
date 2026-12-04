@@ -19,7 +19,8 @@ export const siteConfig = {
 
   // Contato exibido no footer (e-mail + telefone)
   contact: {
-    email: "hdlgithub@gmail.com",
+    // Mesmo e-mail de suporte das páginas públicas do app em hdlsolucoes.dev.br
+    email: "suportehdlsolucoes@hdlsolucoes.dev.br",
     // Telefone em formato de exibição e em formato E.164 para o link tel:
     phoneDisplay: "(32) 99825-3348",
     phoneHref: "+5532998253348",
