@@ -10,7 +10,7 @@ import Placeholder from "./Placeholder";
  */
 const SLIDES = [
   { src: "/rotas.jpeg", label: "screenshot-rotas", caption: "Destinos turísticos por macrorregião" },
-  { src: "/audio.jpeg", label: "screenshot-audioguia", caption: "Áudio-guia e história de cada marco" },
+  { src: "/audio.jpeg", label: "screenshot-audioguia", caption: "Áudio-guia e história de cada atrativo" },
   { src: "/caminhadas.jpeg", label: "screenshot-caminhadas", caption: "Percursos de corrida e caminhada" },
   { src: "/eventos.jpeg", label: "screenshot-eventos", caption: "Manifestações culturais por cidade" },
   { src: "/guia.jpeg", label: "screenshot-guia-local", caption: "Guia Local com serviços úteis" },

@@ -82,9 +82,9 @@ export default function Hero() {
             variants={fade}
             className="mt-6 max-w-xl text-lg leading-relaxed text-white/80"
           >
-            Rotas guiadas, áudio-guia narrativo e recompensas a cada marco que
-            você descobre. Uma jornada por Cataguases, Leopoldina/Piacatuba e
-            Itamarati — que cabe no seu bolso.
+            Rotas guiadas, áudio-guia narrativo e uma medalha a cada atrativo
+            que você captura. Uma jornada por Cataguases, Itamarati de Minas e
+            Leopoldina/Piacatuba — que cabe no seu bolso.
           </motion.p>
 
           <motion.div variants={fade} className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-5">

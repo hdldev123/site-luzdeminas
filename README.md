@@ -2,7 +2,7 @@
 
 Landing page de divulgação (one-page, responsiva, foco em conversão) do app
 **Luz de Minas**: turismo histórico e cultural da Zona da Mata mineira e do
-**Circuito Luz de Minas** (Cataguases, Leopoldina e Piacatuba/Itamarati).
+**Circuito Luz de Minas** (Cataguases, Itamarati de Minas e Leopoldina/Piacatuba).
 
 Construída com **Next.js (App Router) + Tailwind CSS + TypeScript**, mobile-first,
 acessível (contraste AA, navegação por teclado, semântica) e otimizada para SEO.
@@ -42,7 +42,7 @@ src/
 │  ├─ HowItWorks.tsx    # 3. como funciona (3 passos)
 │  ├─ Features.tsx      # 4. grid de funcionalidades
 │  ├─ Cities.tsx        # 5. cidades do circuito
-│  ├─ Gamification.tsx  # 6. conquistas / QR
+│  ├─ Gamification.tsx  # 6. captura de atrativos / medalhas
 │  ├─ LocalGuide.tsx    # 7. guia local + "Seja um parceiro"
 │  ├─ Accessibility.tsx # 8. compromisso de acessibilidade
 │  ├─ FinalCTA.tsx      # 9. faixa final de download
@@ -80,7 +80,7 @@ As imagens aparecem como molduras com rótulos `<<...>>` via o componente
    O `alt` sugerido já está no atributo `alt` de cada `Placeholder`.
 
 Placeholders existentes: `<<screenshot-hero>>`, `<<foto-cataguases>>`,
-`<<foto-leopoldina>>`, `<<foto-piacatuba>>`, `<<qr-marco>>`.
+`<<foto-leopoldina>>`, `<<foto-piacatuba>>`.
 
 ### Imagem de compartilhamento (Open Graph) e ícones
 - Adicione `public/og-image.jpg` (**1200×630**) — referenciada em `layout.tsx`.

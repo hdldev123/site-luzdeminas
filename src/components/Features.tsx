@@ -3,48 +3,74 @@ import Reveal from "./Reveal";
 import {
   RouteIcon,
   AudioIcon,
-  QrIcon,
+  CaptureIcon,
   MedalIcon,
+  DownloadIcon,
   TagIcon,
+  CultureIcon,
+  WaterfallIcon,
   HeartPulseIcon,
+  BellIcon,
   AccessibilityIcon,
 } from "./Icons";
 
+// Card-líder + 10 recursos = 12 células: fecha as linhas tanto no grid de 2
+// quanto no de 3 colunas. Ao incluir ou tirar um item, mantenha essa conta.
 const FEATURES = [
   {
     icon: RouteIcon,
-    title: "Rotas turísticas curadas",
-    text: "Roteiros organizados por macrorregião e cidade, com marcos históricos geolocalizados no mapa — a espinha dorsal de toda a experiência.",
+    title: "Rotas guiadas por 52 atrativos",
+    text: "Cataguases, Itamarati de Minas e Leopoldina/Piacatuba em roteiros curados por macrorregião, com os atrativos na ordem sugerida — a espinha dorsal de toda a experiência.",
   },
   {
     icon: AudioIcon,
     title: "Áudio-guia narrativo",
-    text: "A história de cada marco contada em áudio enquanto você caminha — como ter um guia no bolso.",
+    text: "Fotos, história e a narração de cada atrativo enquanto você caminha — como ter um guia no bolso.",
   },
   {
-    icon: QrIcon,
-    title: "Colete marcos via QR Code",
-    text: "Gamificação com validação de presença: você precisa estar lá de verdade para registrar o marco.",
+    icon: CaptureIcon,
+    title: "Captura de atrativos",
+    text: "Chegue a até 70 m e capture a medalha do lugar no cenário ilustrado da cidade ou pela câmera. A validação é feita nos nossos servidores: é preciso estar lá de verdade.",
   },
   {
     icon: MedalIcon,
-    title: "Conquistas e medalhas",
-    text: "Desbloqueie badges ao completar rotas e descobrir novos pontos. Colecione sua jornada.",
+    title: "Quadro de medalhas",
+    text: "Cada atrativo tem arte própria. Suba de bronze a diamante, acumule pontos e compartilhe a medalha nos Stories ou no WhatsApp.",
+  },
+  {
+    icon: DownloadIcon,
+    title: "Funciona offline",
+    text: "Baixe a rota antes de sair: textos, fotos, áudios e trajetos ficam no celular para o passeio sem internet.",
   },
   {
     icon: TagIcon,
     title: "Guia Local com cupons",
-    text: "Restaurantes, hotéis, farmácias e lojas parceiras com “Como Chegar”, WhatsApp e descontos.",
+    text: "Serviços, restaurantes, hotéis, lojas, postos e farmácias com “Como Chegar”, WhatsApp e cupons nos parceiros em destaque.",
+  },
+  {
+    icon: CultureIcon,
+    title: "Manifestações culturais",
+    text: "Festas e tradições de cada cidade, com galeria de fotos, história e avaliações de quem já foi.",
+  },
+  {
+    icon: WaterfallIcon,
+    title: "Cachoeiras regionais",
+    text: "Cachoeiras de cidades vizinhas reunidas numa só lista, com a rota de carro pelo Google Maps e avaliações.",
   },
   {
     icon: HeartPulseIcon,
-    title: "Rotas de saúde",
-    text: "Percursos de caminhada e corrida por cidade, que abrem o trajeto direto no seu app de mapas.",
+    title: "Saúde e bem-estar",
+    text: "Percursos de corrida e caminhada por cidade, que abrem no seu app de mapas, e seus passos e calorias pelo Health Connect.",
+  },
+  {
+    icon: BellIcon,
+    title: "Avisos da sua cidade",
+    text: "Notificações de eventos e novidades do circuito. Você escolhe o que quer receber nas Configurações.",
   },
   {
     icon: AccessibilityIcon,
     title: "Acessibilidade de verdade",
-    text: "Ajuste de tamanho de fonte e ajustes de acessibilidade nativos para todo mundo aproveitar o passeio.",
+    text: "Alto contraste e ajuste do tamanho da fonte em todo o app, para todo mundo aproveitar o passeio.",
   },
 ];
 
@@ -58,7 +84,7 @@ export default function Features() {
         <SectionHeading
           eyebrow="Tudo num só app"
           title="Funcionalidades pensadas para explorar"
-          description="Do primeiro marco à última medalha, cada recurso aproxima você da história viva da Zona da Mata."
+          description="Do primeiro atrativo à última medalha, cada recurso aproxima você da história viva da Zona da Mata."
         />
 
         {/* Grid assimétrico: o primeiro recurso é o card-líder, escuro e

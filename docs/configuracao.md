@@ -85,9 +85,9 @@ Para usar uma imagem real:
 | Uso        | Arquivo        |
 |------------|----------------|
 | Hero       | `/inicio.jpeg` |
-| Carrossel  | `/rotas.jpeg`, `/audio.jpeg`, `/qr.jpeg`, `/medalhas.jpeg`, `/guia.jpeg` |
+| Carrossel  | `/rotas.jpeg`, `/audio.jpeg`, `/caminhadas.jpeg`, `/eventos.jpeg`, `/guia.jpeg`, `/medalhas.jpeg`, `/perfil.jpeg`, `/menu.jpeg` |
 | Cidades    | `/cataguases.png`, `/leopoldina.jpg`, `/itamarati.png` |
-| Gamificação| `/cataguases.png` (marco ilustrativo) |
+| Gamificação| `/cataguases.png` (atrativo ilustrativo) |
 
 Todas as imagens da página já estão conectadas. Para trocar qualquer uma, basta
 substituir o arquivo em `public/` (mesmo nome) ou ajustar o `src` no componente.

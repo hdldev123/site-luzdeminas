@@ -39,8 +39,8 @@ export default function FinalCTA() {
             </h2>
 
             <p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-white/80">
-              Baixe o app e comece agora a colecionar marcos, medalhas e
-              memórias por Cataguases, Leopoldina e Piacatuba/Itamarati.
+              Baixe o app e comece agora a colecionar atrativos, medalhas e
+              memórias por Cataguases, Itamarati de Minas e Leopoldina/Piacatuba.
             </p>
 
             <div className="mt-10 flex justify-center">

@@ -1,23 +1,23 @@
 import SectionHeading from "./SectionHeading";
 import Reveal from "./Reveal";
 import Carousel from "./Carousel";
-import { RouteIcon, MapPinIcon, QrIcon } from "./Icons";
+import { RouteIcon, MapPinIcon, CaptureIcon } from "./Icons";
 
 const STEPS = [
   {
     icon: RouteIcon,
     title: "Escolha uma rota",
-    text: "Selecione uma rota curada por cidade ou macrorregião e veja os marcos históricos no mapa.",
+    text: "Em Destinos Turísticos, escolha Cataguases, Itamarati de Minas ou Leopoldina/Piacatuba e veja os atrativos na ordem sugerida.",
   },
   {
     icon: MapPinIcon,
-    title: "Visite os marcos",
-    text: "Caminhe até cada ponto e ouça a história no áudio-guia narrativo enquanto explora.",
+    title: "Chegue até o atrativo",
+    text: "Siga o roteiro com o “Como chegar” no seu app de mapas e ouça a história de cada lugar no áudio-guia narrativo.",
   },
   {
-    icon: QrIcon,
-    title: "Escaneie o QR e ganhe conquistas",
-    text: "Valide sua presença lendo o QR Code no local e desbloqueie medalhas a cada descoberta.",
+    icon: CaptureIcon,
+    title: "Capture e ganhe medalhas",
+    text: "A até 70 metros do atrativo, a captura é liberada: toque na coruja, no cenário ilustrado ou pela câmera, e a medalha do lugar é sua.",
   },
 ];
 
@@ -63,8 +63,8 @@ export default function HowItWorks() {
           Veja o app em ação
         </h3>
         <p className="mx-auto mt-3 max-w-xl text-center text-ink/70 dark:text-slate-300">
-          Um passeio pelas telas do Luz de Minas — das rotas guiadas às conquistas
-          que você desbloqueia pelo caminho.
+          Um passeio pelas telas do Luz de Minas — das rotas guiadas às medalhas
+          que você captura pelo caminho.
         </p>
         <div className="mt-10">
           <Carousel />
